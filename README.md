@@ -8,6 +8,8 @@ Harbor Kite is a JavaScript player for the Season 3 Armor arena. Its most import
 
 ## Try the report
 
+For a separate analysis of how many ranked sets bots played between two public snapshots, see [Measuring ladder pace](observations/README.md). It includes a small offline dataset and a way to repeat the comparison.
+
 With Node.js 20 or newer, run these from this directory. No package install, API key or login is needed.
 
 ```sh
